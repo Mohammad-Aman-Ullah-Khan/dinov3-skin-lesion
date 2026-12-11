@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using the metadata below."
+type: software
+title: "Lesion-Aware Dual Attention and Adaptive Multiscale Fusion for Dermoscopic Skin Lesion Classification (code)"
+version: "1.0.1"
+authors:
+  - family-names: Khan
+    given-names: "Mohammad Aman Ullah"
+    email: mohammad.aman.ullah.khan.pi@gmail.com
+    affiliation: "BRAC University"
+doi: "10.5281/zenodo.23252739"
+url: "https://github.com/Mohammad-Aman-Ullah-Khan/dinov3-skin-lesion"
+repository-code: "https://github.com/Mohammad-Aman-Ullah-Khan/dinov3-skin-lesion"
+license: MIT
+keywords:
+  - skin lesion classification
+  - dermoscopy
+  - self-supervised learning
+  - attention mechanism
+  - multiscale fusion
+  - HAM10000
+abstract: >
+  Code for a dermoscopic skin lesion classification framework built on a
+  DINOv3-pretrained ConvNeXt-B backbone with three modules: Lesion-Aware Dual
+  Attention (LADA), Adaptive Dilated Scale Fusion (ADSF) and Cross-Scale Gated
+  Aggregation (CSGA), trained with a class-balanced adaptive margin objective
+  under five-fold lesion-grouped cross-validation on HAM10000, with external
+  evaluation on ISIC 2017, PAD-UFES-20 and BCN20000.
+preferred-citation:
+  type: article
+  title: "Lesion-Aware Dual Attention and Adaptive Multiscale Fusion with Self-Supervised Convolutional Backbone for Dermoscopic Skin Lesion Classification"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: Khan
+      given-names: "Mohammad Aman Ullah"
+      affiliation: "BRAC University"
+    - family-names: Rahat
+      given-names: "Irfan Sadiq"
+      affiliation: "VIT-AP University"
+    - family-names: Khasim
+      given-names: "Syed"
+      affiliation: "VIT-AP University"
