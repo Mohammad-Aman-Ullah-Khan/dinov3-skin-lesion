@@ -8,7 +8,7 @@
 Official implementation of:
 
 > **"Lesion-Aware Dual Attention and Adaptive Multiscale Fusion with Self-Supervised Convolutional Backbone for Dermoscopic Skin Lesion Classification"**
-> Mohammad Aman Ullah Khan, Irfan Sadiq Rahat, Syed Khasim. Manuscript submitted, 2026. Citation details will be added on publication.
+> Mohammad Aman Ullah Khan, Syed Khasim. Manuscript submitted, 2026. Citation details will be added on publication.
 
 ---
 
