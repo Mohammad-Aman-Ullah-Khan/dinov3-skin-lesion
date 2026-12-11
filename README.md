@@ -1,7 +1,6 @@
 # DINOv3 ConvNeXt-B with LADA · ADSF · CSGA for Dermoscopic Skin Lesion Classification
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23252739.svg)](https://doi.org/10.5281/zenodo.23252739)
-[![Under Review](https://img.shields.io/badge/Under%20Review-Biomedical%20Signal%20Processing%20%26%20Control-blue)](https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-brightgreen)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-orange)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -9,8 +8,6 @@
 Official implementation of:
 
 > **"DINOv3 ConvNeXt B with Lesion Aware Multiscale Feature Adaptation for Dermoscopic Skin Lesion Classification"**  
-> Mohammad Aman Ullah Khan et al., under review, Biomedical Signal Processing and Control (Elsevier), 2026*  
-> Manuscript ID: BSPC-D-26-19900
 
 ---
 
@@ -218,22 +215,6 @@ The fitted temperature T = 0.155 < 1 means the uncalibrated model is *under*conf
 
 ---
 
-## Citation
-
-If you use this code, please cite our paper (BibTeX will be updated upon acceptance):
-
-```bibtex
-@article{khan2026dinov3skin,
-  title   = {DINOv3 ConvNeXt B with Lesion Aware Multiscale Feature Adaptation
-             for Dermoscopic Skin Lesion Classification},
-  author  = {Khan, Mohammad Aman Ullah and others},
-  journal = {Biomedical Signal Processing and Control},
-  year    = {2026},
-  note    = {Under review. Manuscript ID: BSPC-D-26-19900}
-}
-```
-
----
 
 ## License
 
